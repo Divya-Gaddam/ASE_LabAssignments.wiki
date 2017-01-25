@@ -7,5 +7,7 @@ Question : Draw a class diagram for chat application and create a repository wit
 screenshots:
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab1/Documentation/classDiagram.PNG)
 
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab1/Documentation/analytics%20graph_milestone1.PNG)
+
 
 
