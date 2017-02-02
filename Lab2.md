@@ -20,6 +20,7 @@ Register page screenshot:
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab2/Documentation/RegisterPage_screenshot.PNG)
 
 Google places autocomplete:
+
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab2/Documentation/autoComplete.PNG)
 
 DIrections and weather homepage:
