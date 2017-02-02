@@ -10,6 +10,7 @@ Home Page wireFrame:
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab2/Documentation/HomePage_WireFrame1.PNG)
 
 RegisterPage wireframe:
+
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab2/Documentation/RegisterPage_WireFrame.PNG)
 
 Login page screen shot:
