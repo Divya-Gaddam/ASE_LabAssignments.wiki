@@ -18,8 +18,10 @@ Register Page:
 Home Page having Mash up application. The microphone can be used to record speech and convert it to text.
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab3/Documentation/HomePage.PNG)
 
-Once the speech is recognized, it is displayed in pink color. If it is recognized it will turn black.
-The text is recognized and Sentiment score is displayed.
+Once the speech is recognized, it is displayed in pink color. 
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab3/Documentation/SpeechRecognition.PNG)
+
+If it is recognized it will turn black.The text is recognized and Sentiment score is displayed.
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab3/Documentation/mashup2.PNG)
 
 
