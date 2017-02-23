@@ -5,7 +5,17 @@ Question - Create an Android application for user’s signup. This will manage a
 Answer:
 
 The Register page screen shot is given below. It has the options to take a picture or fetch address of the user using maps. Register page is 
+
+
+
+
+
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab5/Documentation/RegisterBasic.jpeg)
+
+
+
+
+
 
 If you click on the profile picture mark, it will give options to take a picture or select it from gallery. The associated screenshot is below:
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab5/Documentation/ImageOptions.jpeg)
