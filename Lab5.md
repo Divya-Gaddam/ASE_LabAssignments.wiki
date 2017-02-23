@@ -7,10 +7,10 @@ Answer:
 The Register page screen shot is given below. It has the options to take a picture or fetch address of the user using maps. Register page is 
 
 
+![](![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab5/Documentation/RegisterBasic.jpeg))
 
 
 
-![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab5/Documentation/RegisterBasic.jpeg)
 
 
 
