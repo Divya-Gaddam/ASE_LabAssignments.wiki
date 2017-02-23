@@ -1,3 +1,25 @@
 ### Name - Divya Gaddam ; Class ID - 24 ; Lab5 - Register form with picture and location options
 
-Question - 
+Question - Create an Android application for user’s signup. This will manage a user’s profile such as First name, Last name, Image, Address etc. Image should be populated by using Camera or Gallery. Address should be populated using Location Manager. After Signup, show an Activity named “Home” which has a Map with Custom Marker (Use the image from Signup form) at current location.
+
+Answer:
+
+The Register page screen shot is given below. It has the options to take a picture or fetch address of the user using maps. Register page is 
+
+
+If you click on the profile picture mark, it will give options to take a picture or select it from gallery. The associated screenshot is below:
+
+
+If the Take a photo button is clicked, it will take you to the camera application. For this to happen, required permissions to access camera has to be given for the app.
+
+
+After taking the picture with camera, it will be populated on the image view as shown below:
+
+
+If select from gallery option is selected, it will open the gallery to select an image.
+
+
+If an image is selected from the gallery, it is populated on the register screen in the image view as shown below:
+
+
+IF the details are filled and the Register button is clicked then it will fetch the address of the current user and the marker for the maps is 
