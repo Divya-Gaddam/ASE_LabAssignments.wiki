@@ -16,7 +16,10 @@ If the input word is "love", it is very less related to science field. Hence the
 
 
 Cardboard app treasure hunt is developed to implement all the features asked in the question 1
-Spatial Audio: Audio of the game 
+Spatial Audio: Audio of the game seems to be coming from different angles and the volume decreases and increases depending on the object presence.
+Head Tracking: The view of the app updates with the head movement
+User Event Handling: The cube disappears if we touch it with a vibration and a new cube appears at different location.
+Game: Treasure hunt game is the complete one which implements all these features
 Treasure Hunt App works with any VR viewer and uses the touch events to interact with the system.
 
 The treasure hunt is a game for the Google Cardboard which demonstrates the following core features of the google VR SDK.
