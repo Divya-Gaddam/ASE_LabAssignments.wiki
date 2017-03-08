@@ -6,7 +6,7 @@
 **Create a basic login with 2 buttons “Login” and “Register”.On clicking “Login” button, user should be navigated to “Home” page. On clicking “Register” button, user should be navigated to “Registration” page**
 
 The login web page is as shown below:
-
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/login%20page.PNG)
 
 The Register web page is as shown below:
 
