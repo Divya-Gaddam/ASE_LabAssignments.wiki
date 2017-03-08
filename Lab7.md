@@ -39,6 +39,18 @@ If the input is Salt then its plot has more negative content. So result has more
 
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/result4.PNG)
  
+The application is run in android and the screen shots are given below:
+
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/Login%20Details%20Android.jpeg)
 
 
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/loginerrorphn.jpeg)
+
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/register%20android.jpeg)
+
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/home%20android.jpeg)
+
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/result1%20android.jpeg)
+
+![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab7/Documentation/result2%20android.jpeg)
 
