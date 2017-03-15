@@ -15,6 +15,30 @@ Splashscreen :
 
 
 
-Vibrate 👍 
+Vibrate : 
+
+
+Login page in android: 
+
+
+Sign up page in android: 
+
+
+Home page in android: 
+
+
+Results:
+
+
+Yslow results for login page:
+
+
+
+Yslow results for signup page:
+
+
+Yslow results for home page:
+
+
 
 
