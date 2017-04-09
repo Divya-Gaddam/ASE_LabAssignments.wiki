@@ -44,3 +44,37 @@ MONGODB WHEN TWO STUDENT DETAILS ARE ADDED
 HOME SCREEN WHEN CLICKED ON VIEW DETAILS
 
 
+Admin can also delete the student from the Home screen, the deleted student is also removed from Mongo DB and the user is not displayed in Home screen.
+
+STUDENT ID IS GIVEN TO DELETE
+
+
+ON SUCCESSFUL DELETION, SCREEN IS REDIRECTED TO
+
+
+UPDATED STUDENT LIST AFTER DELETION
+
+
+
+Apart from adding new students, admin can update the student details too. The updated details will be stored in Mongo DB and the same in displayed in Home Screen also.
+
+UPDATE STUDENT DETAILS HERE
+
+
+
+
+ON SUCCESSFUL UPDATE SCREEN IS REDIRECTED TO
+
+
+
+UPDATED STUDENT DETAILS ARE REFLECTED ON THE HOME SCREEN
+
+
+REFERENCES:
+
+http://stackoverflow.com
+
+https://mlab.com
+
+https://aws.amazon.com/
+
