@@ -6,6 +6,7 @@
 **Lab 10 Task**:
 
 The main aim of this tutorial is to develop REST services for CRUD operation in MongoDB, this REST service is used in web application which contains Admin Login, Student Details, Home page where admin can view list of students and also admin can update/delete details. This application has to be deployed in Amazon AWS.
+
 **Softwares/Tools Used :**
 
 Mongo DB, Amazon AWS, WebStorm, HTML, NodeJS, CSS
