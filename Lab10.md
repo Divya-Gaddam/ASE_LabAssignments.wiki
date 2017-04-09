@@ -13,10 +13,11 @@ Mongo DB, Amazon AWS, WebStorm, HTML, NodeJS, CSS
 
 **Application Desciption :**
 
-This application is mainly to perform CRUD operations in Mongo DB with REST Service. Application contains Login page where the Admin has to login with valid details. After login list of students are fetched from Mongo DB and displayed on Home Screen. Admin can also add new student details. Apart from this admin can update the student details and can delete the existing student. This application is deployed in Amazon AWS with below WAR file .
-
+This application is mainly to perform CRUD operations in Mongo DB with REST Service. Application contains Login page where the Admin has to login with valid details. After login list of students are fetched from Mongo DB and displayed on Home Screen. Admin can also add new student details. Apart from this admin can update the student details and can delete the existing student. This application is deployed in Amazon AWS with zar file of source code
 
 Once the application is deployed successfully in AWS a link is generated. Through which any one can access to the application.
+
+studentdb-env.us-west-2.elasticbeanstalk.com 
 
 ![](https://github.com/Divya-Gaddam/ASE_LabAssignments/blob/master/Lab10/Documentation/deploy1.png)
 
